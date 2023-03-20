@@ -10,22 +10,21 @@
   - A user can have sub pages of a page. Which is a nested page
 
 - **Blocks**
-  - The user will be able to interact with a support bot.
-    - The support bot will be able to guide users on the features of the website.
-    - The bot will have a personality that mirrors that of an advisor.
-    - The user will be able to click a chat bubble on the bottom right that initiates a new instance of the chat bot.
-    - The bot will be able to reference past messages in the responses.
+  - The content blocks inside of pages, including nested blocks. These are the building blocks of a page
+    - User can create a Kanban board
+    - User can create a To-Do List
+    - User can create code blocks
+    - User can create tables
+    - User can create databases
+    - User can create text blocks
+    - User can create lists 
 
 - **Templates**
-  - The user will be able to interact with a support bot.
-    - The support bot will be able to guide users on the features of the website.
-    - The bot will have a personality that mirrors that of an advisor.
-    - The user will be able to click a chat bubble on the bottom right that initiates a new instance of the chat bot.
-    - The bot will be able to reference past messages in the responses.
+  - To store prefilled page templates that have a predefined structure and content
+    - Prebuilt To-Do List Kanban Board
+    - Prebuilt Journal
+    - Prebuilt Reading List
+    - Prebuilt Database
+    - Prebuilt Table
+    - Prebuilt Code Blocks
 
-- **BlockTypes**
-  - The user will be able to interact with a support bot.
-    - The support bot will be able to guide users on the features of the website.
-    - The bot will have a personality that mirrors that of an advisor.
-    - The user will be able to click a chat bubble on the bottom right that initiates a new instance of the chat bot.
-    - The bot will be able to reference past messages in the responses.
