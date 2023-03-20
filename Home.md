@@ -6,7 +6,7 @@ dbDiagram - This would be my database schema that I used to complete this projec
 
 Languages
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css, py)](https://skillicons.dev)
 
 Frontend Technologies 
 
@@ -14,4 +14,4 @@ Frontend Technologies
 
 Backend Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=express,sequelize,sqlite,postgres,postman)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=flask,sqlite,postgres,postman)](https://skillicons.dev)
