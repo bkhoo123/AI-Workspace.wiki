@@ -4,4 +4,7 @@ Feel free to click the pages on the right to go to each section to see what you'
 
 dbDiagram - This would be my database schema that I used to complete this project.
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,react)](https://skillicons.dev)
+Frontend Technologies Used
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,react, express)](https://skillicons.dev)
+
+
