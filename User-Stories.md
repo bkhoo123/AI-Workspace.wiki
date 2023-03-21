@@ -29,7 +29,10 @@
 ### Pages
 - When I am on a specific workspaces page `/home/pages/:pageId`:
   - I am able to view the content of my pages
-  - I am able to create, read, update, delete content on the pages I'm currently working on and create blocks of content
+  - I am able to create a new page.
+  - I can delete existing pages I no longer want.
+  - I can edit pages that I want to keep sandboxing in.
+  - I can find a list of all of my pages I currently have in the workspace. 
   - I am able to use a Forward slash "/" keyword to key into the specific block type I want to use and populate the page with
   - I am able to reorder the blocks of content on the page to my desired position. 
 
@@ -37,10 +40,14 @@
 - When I am looking at the templates page `/home/templates:
   - I will be able to see a list of templates to choose from that I can use. 
   - I should be able to get a template by clicking a button "Get Template" which I can then use. 
-  - The list of templates will be prebuilt./ 
-
+  - The list of templates will be prebuilt.
+  - I should be able to find a template that is useful that I can reference in terms of what I want to build or have examples of how the website is used 
 
 ### Search Bar
 - I can search for content in my workspace using a search bar in my dashboard on the top left. 
   - I am able to filter and find the content with a keyword search 
   - I will be able to possibly see a list of possible dropdown values.
+
+### AI Assistant
+- I am able to access an AI Assistant to assist me with note taking / project management
+  - My AI assistant will be able to autocomplete, help me summarize, etc. 
