@@ -13,6 +13,6 @@ Signup Page
 
 Workspace Page
 
-You will be able to create new pages here. You will also be able to switch between your workspaces on the top left. You will be able to look at prefilled templates to use on this page.
+You will be able to create new pages here. You will also be able to switch between your workspaces on the top left. You will be able to look at prefilled templates to use on this page. This will also be where begin to create blocks of content on the selected page. 
 
 ![Workspace Page](https://user-images.githubusercontent.com/102838003/226676564-7f9fdb23-db73-4942-a8b9-d15d53285689.PNG)
