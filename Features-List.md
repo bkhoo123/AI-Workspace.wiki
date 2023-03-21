@@ -28,3 +28,14 @@
     - Prebuilt Table
     - Prebuilt Code Blocks
 
+- **Search**
+  - Will have a search bar on the dashboard on the top left of the dashboard
+    - User can search for content inside specific pages
+    - User can search for content inside the content blocks 
+    - User can search across multiple work spaces or pages or across his entire board
+
+- **AI Integration**
+  - AI assistant capable of multiple features
+    - AI assistant will be able to help write summaries based on topics you give it. 
+    - AI assistant will be able to parse your databases and find the data you're looking for.
+
