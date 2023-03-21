@@ -15,4 +15,11 @@ Workspace Page
 
 You will be able to create new pages here. You will also be able to switch between your workspaces on the top left. You will be able to look at prefilled templates to use on this page. This will also be where begin to create blocks of content on the selected page. 
 
+
+
 ![Workspace Page](https://user-images.githubusercontent.com/102838003/226676564-7f9fdb23-db73-4942-a8b9-d15d53285689.PNG)
+
+
+This is where you will start creating the magic of your mind and whatever comes to your brain. 
+
+![Pages](https://user-images.githubusercontent.com/102838003/226685163-b4787616-7cb2-4527-944a-e20b819719ec.PNG)
