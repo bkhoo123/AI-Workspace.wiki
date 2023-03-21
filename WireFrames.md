@@ -23,3 +23,8 @@ You will be able to create new pages here. You will also be able to switch betwe
 This is where you will start creating the magic of your mind and whatever comes to your brain. 
 
 ![Pages](https://user-images.githubusercontent.com/102838003/226685163-b4787616-7cb2-4527-944a-e20b819719ec.PNG)
+
+
+Wireframes
+![Wired](https://user-images.githubusercontent.com/102838003/226702488-57bf4834-9bee-4d45-b097-ac2c05b21fbd.PNG)
+
