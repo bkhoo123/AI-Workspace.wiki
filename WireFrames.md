@@ -10,7 +10,6 @@ Signup Page
 
 ![signup_idea_fusion](https://user-images.githubusercontent.com/102838003/226487514-b41ae7a8-80ab-4e33-bdfd-dcea306979d7.PNG)
 
-
 Workspace Page
 
 You will be able to create new pages here. You will also be able to switch between your workspaces on the top left. You will be able to look at prefilled templates to use on this page. This will also be where begin to create blocks of content on the selected page. 
